@@ -1,0 +1,54 @@
+serwer:
+obsługa plików
+obłsuga logowania
+rejestracja użytkowników
+
+obsługa aukcji:
+    -wystawianie
+    -licytacja
+        -obłsuga cen
+        -podbijanie
+        -automatyczne zamykanie
+    -
+
+client:
+podpięcie się do socetu
+logowanie
+rejestracja
+wybór aukcji *
+
+
+koncepcja:
+
+panel logownaia / rejestraowania
+-admin (rozszerzenie usera)
+    -edycja cen aukcji
+    -przedwczesne zamknięcie aukcji *
+    -generowanie raportow administratora z danego dnia
+    -obługa userów (nadanie admina, blokada kont)
+    -dodawanie / usuwanie kategorii aukcji
+    -usunięcie aukcji
+-user 
+    {-moje aukcje
+        -lista aukcji w których biorę udział
+            -opcja wyboru kategorii z istniejącucj, lub prośba do admina o nowe
+    -moje oferty
+        -listaw aukcji, które wystawiam
+        - edycja ofert (aż do czasu rozpoczęcia)
+    -wygrane
+        -lista
+    } - panel użytkownika
+    
+    -wystawianie aukcji
+        -tytuł
+        -opis
+        -kategoria
+        -cena wywoławcza
+        -czas trwania
+        -kategoria (jeżeli nie istnieje, to masz móc wysyać prośbę do admina)
+
+    -filtrowanie ofert
+    
+    -licytacja z walidacją
+        -możliwość licytacji ceny
+        -sprawdzenie, poprawności ceny (czy jest większa niż aktualnie wystawiona, czy aukcja jest dalej aktywna, czy nie jesteśmy jej właścieielem) 
