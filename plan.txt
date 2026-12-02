@@ -42,7 +42,6 @@ panel logownaia / rejestraowania
     -wystawianie aukcji
         -tytuł
         -opis
-        -kategoria
         -cena wywoławcza
         -czas trwania
         -kategoria (jeżeli nie istnieje, to masz móc wysyać prośbę do admina)
